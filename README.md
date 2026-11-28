@@ -4,7 +4,7 @@ IT Support Professional pursuing CCNA certification and building hands-on networ
 
 ## Certifications
 - CompTIA A+
-- CCNA (In Progress)
+- CCNA 
 
 ## Connect
 
