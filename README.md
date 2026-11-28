@@ -7,10 +7,11 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 
 [![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)](https://www.credly.com/badges/fb0f5255-7f9e-425d-a304-f14884692f9c)
 
-
 ## Skills
-- **Networking:** subnetting, VLANs and trunking, routing and other various networking troubleshooting
-- **Support:** Developing, ticket management, escalations, team leadership
+- **Networking:** TCP/IP, subnetting, VLANs, trunking, static and dynamic routing, OSPF, ACLs, NAT
+- **Network Services:** DHCP, DNS, SNMP, network troubleshooting
+- **IT Support:** Technical troubleshooting, ticket management, escalations
+- **Leadership:** Team development, coaching, performance management
 
 ## Projects
 
@@ -18,7 +19,7 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 |---|---|---|
 | **VLANs** | Network segmentation, access ports | 🔲 Planned |
 | **Trunking** | 802.1Q links between devices | 🔲 Planned |
-| **Routing** | Static, default and dynmaic routes | 🔲 Planned |
+| **Routing** | Static, default and dynamic routes | 🔲 Planned |
 | **Access Control Lists** | Standard and extended traffic filtering | 🔲 Planned |
 | **DHCP** | Address pools, relay, client troubleshooting | 🔲 Planned |
 
