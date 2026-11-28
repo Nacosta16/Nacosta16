@@ -13,10 +13,14 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 - **Support:** Developing, ticket management, escalations, team leadership
 
 ## Projects
-| Project | Topics | Status |
+
+| Lab | What it covers | Status |
 |---|---|---|
-| [EIGRP successor routes](https://github.com/Nacosta16/CCNA-EIGRP-Lab) | EIGRP, feasibility condition | Notes written, topology to be added |
-| VLANs and OSPF lab | VLANs, trunking, inter-VLAN routing, OSPF | Planned |
+| **VLANs** | Network segmentation, access ports | 🔲 Planned |
+| **Trunking** | 802.1Q links between devices | 🔲 Planned |
+| **Routing** | Static, default and dynmaic routes | 🔲 Planned |
+| **Access Control Lists** | Standard and extended traffic filtering | 🔲 Planned |
+| **DHCP** | Address pools, relay, client troubleshooting | 🔲 Planned |
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicholas_Acosta-blue?logo=linkedin)](https://www.linkedin.com/in/nicholas-acosta-b74997306)
