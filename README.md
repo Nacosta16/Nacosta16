@@ -17,8 +17,7 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 
 | Lab | What it covers | Status |
 |---|---|---|
-| [**VLANs**](https://github.com/Nacosta16/VLAN-Lab) | Network segmentation, access ports | 🔲 Planned |
-| **Trunking** | 802.1Q links between devices | 🔲 Planned |
+| [**VLANs**](https://github.com/Nacosta16/VLAN-Lab) | Network segmentation, access ports, trunking, ROAS | 🔲 Planned |
 | **Routing** | Static, default and dynamic routes | 🔲 Planned |
 | **Access Control Lists** | Standard and extended traffic filtering | 🔲 Planned |
 | **DHCP** | Address pools, relay, client troubleshooting | 🔲 Planned |
