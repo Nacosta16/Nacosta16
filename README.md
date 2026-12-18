@@ -20,7 +20,7 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 | [**VLANs**](https://github.com/Nacosta16/VLAN-Lab) | Network segmentation, access ports, trunking, ROAS | ✅ Completed |
 | [**Routing**](https://github.com/Nacosta16/Routing) | Static and dynamic OSPF routes | ✅ Completed |
 | [**Access Control Lists**](https://github.com/Nacosta16/Access-Control-Lists-ACLS-) | Standard and extended traffic filtering | ✅ Completed |
-| **DHCP** | Address pools, relay, client troubleshooting | 🔲 In Progress |
+| [**DHCP**](https://github.com/Nacosta16/DHCP) | Address pools, relay, client troubleshooting | 🔲 In Progress |
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicholas_Acosta-blue?logo=linkedin)](https://www.linkedin.com/in/nicholas-acosta-b74997306)
