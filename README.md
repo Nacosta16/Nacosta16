@@ -24,3 +24,7 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicholas_Acosta-blue?logo=linkedin)](https://www.linkedin.com/in/nicholas-acosta-b74997306)
+
+[![TikTok](https://img.shields.io/badge/TikTok-@tntoday4-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@tntoday4)
+
+🎥 I also make short videos that break down networking concepts like VLANs, routing and EtherChannel.
