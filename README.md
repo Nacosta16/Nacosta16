@@ -21,7 +21,7 @@ CCNA and CompTIA A+ certified Technical Support Team Lead in Orlando, FL, workin
 | [**Routing**](https://github.com/Nacosta16/Routing) | Static and dynamic OSPF routes | ✅ Completed |
 | [**Access Control Lists**](https://github.com/Nacosta16/Access-Control-Lists-ACLS-) | Standard and extended traffic filtering | ✅ Completed |
 | [**DHCP**](https://github.com/Nacosta16/DHCP) | Address pools, relay, client troubleshooting | 🔲 In Progress |
-| [**EtherChannel**]() | LACP, STP, Port-Channel Groups | ⚠ Planned |
+| [**EtherChannel**](https://github.com/Nacosta16/EtherChannel) | LACP, STP, Port-Channel Groups | ⚠ Planned |
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicholas_Acosta-blue?logo=linkedin)](https://www.linkedin.com/in/nicholas-acosta-b74997306)
 
